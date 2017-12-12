@@ -386,16 +386,6 @@ Source:
             .......
             .......
             .......
-                IfStatement: 
-                  Eq: 
-                    Identifier: state
-                    IntConst: 1
-                  Block: None
-                    NonblockingSubstitution: 
-                      Lvalue: 
-                        Identifier: state
-                      Rvalue: 
-                        IntConst: 2
                   IfStatement: 
                     Eq: 
                       Identifier: state
