@@ -532,7 +532,7 @@ To view the result of dataflow analysis as a picture file, need to run the comma
 out.png file will now be generated which has the definition of 'gnt_0'.
 
 
-![alt text](https://drive.google.com/uc?id=1YCJZ198a4jnjtMBxkNEB159pFs3HHlhh)
+![alt text](https://drive.google.com/uc?id=1dW5phkcfLhE8wLCm6CgeuaFsNvAlROxy)
 
 
 ### Control-flow analyzer
@@ -807,7 +807,6 @@ Insights
 Reference
 ----------------
 This tutorial is based on official python documentation for pyverilog - https://pypi.python.org/pypi/pyverilog/0.9.1
-
 
 
 
